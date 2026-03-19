@@ -1,0 +1,12 @@
+<svg width="48" height="52" viewBox="0 0 48 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Left vertical pillar — full height -->
+  <rect x="0" y="0" width="12" height="52" rx="5" fill="currentColor"/>
+  <!-- Top-right block -->
+  <rect x="17" y="0" width="31" height="22" rx="5" fill="currentColor"/>
+  <!-- Center diagonal band -->
+  <path d="M12 23.5 L31 23.5 L20 29.5 L0 29.5 Z" fill="currentColor"/>
+  <!-- Bottom-left small block -->
+  <rect x="14" y="33" width="10" height="11" rx="4" fill="currentColor"/>
+  <!-- Bottom-right block with notched top-left corner -->
+  <path d="M27 33 H43 Q48 33 48 38 V47 Q48 52 43 52 H30 Q27 52 27 49 V33Z" fill="currentColor"/>
+</svg>
